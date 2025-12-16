@@ -1,0 +1,95 @@
+
+:root{
+    --bg-color:#F8FAFC;
+}
+p , span{
+    margin: 0;
+}
+.bg-main{
+    background-color: var(--bg-color) !important;
+}
+.icon{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.bg-grad{
+    background: #7A27FD;
+background: linear-gradient(45deg, rgba(122, 39, 253, 1) 41%, rgba(91, 63, 246, 1) 68%);
+}
+.purple{
+    color:#7F22FE;
+}
+.icon-color{
+color: #6A728f !important;
+}
+.w-75px{
+    width: 2.96875rem;
+}
+.icon-hover{
+    transition: all 0.3s;
+    cursor: pointer;
+}
+.icon-hover:hover{
+    color: #364153;
+    background-color: #F8FAFf;
+}
+.bg-icon{
+    background-color: #F8FAFf;
+}
+.button-hover{
+transition: all .3s;
+}
+.button-hover:hover{
+    transform: translateY(-0.2125rem);
+    box-shadow: #7F22FE 0.01px 0.01px  10px;
+}
+.bg-blue{
+    background: #1D6CFF !important;
+}
+.blue{
+    color: #1D6CFF !important;
+}
+.hover-shadow{
+transition: all 0.3s;
+}
+.hover-shadow:hover{
+   
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .15) !important;
+}
+.bg-red{
+
+    background-color: #ED0028 !important;
+}
+.red{
+
+    color: #ED0028 !important;
+}
+.bg-light-red{
+    background-color:#FFF2F2;
+}
+.bg-orange{
+
+    background-color: #FFA800 !important;
+}
+.bg-light-blue{
+    background-color: #DBEAFE !important;
+}
+.fs-small{
+    font-size: .625rem;
+}
+.green{
+ color:#009966;
+}
+.bg-light-green{
+    background-color: #ECFDF5;
+}
+.gold{
+  
+color:  #FFB900 ;
+}
+.bg-gold{
+  
+background-color:#FEF3C6 ;
+}

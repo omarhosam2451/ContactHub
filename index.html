@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ContactHub</title>
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="./css/all.min.css">
+<link rel="stylesheet" href="./css/bootstrap.min.css">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <div class="container-fluid">
+        <nav class="navbar  navbar-expand-lg bg-white fixed-top">
+  <div class="container ">
+    <div class="d-flex flex-wrap align-baseline">
+      <div class="me-2">
+        <div class=" p-3 rounded-3 text-white fa-x icon bg-grad">
+          <i class="fa-solid fa-address-book"></i>
+        </div>
+      </div>
+      <div class="  ">
+        <p>
+          <p class="fs-4 fw-bold">Contacts <span class="purple">Hub</span></p>  
+        </p>
+        <div class="fs-6">
+            <small class="opacity-75">Smart Contact Manager</small>
+        </div>
+      </div>
+    </div>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+    <div class="d-flex flex-wrap">
+        <div class="">
+            <button class="bg-grad p-2 rounded-3 border-0 text-white button-hover"  data-bs-toggle="modal" data-bs-target="#exampleModal">+add content </button>
+        </div>
+        <div class="icon p-2 mx-3 icon-color icon-hover"><i class="fa-solid fa-bell"></i></div>
+        <div class="icon p-2 mx-3  icon-color icon-hover"><i class="fa-solid fa-gear"></i></div>
+        <div class=" w-75px"><img src="./images/imageye___-_imgi_1_avatar-4.jpg" alt="man" class="w-100 rounded-4"></div>
+    </div>
+        </li>
+      </ul>
+
+    </div>
+  </div>
+</nav>
+       
+    </div>
+<section>
+  <section>
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Add New Contact</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div><form action="">
+        
+      <div class="modal-body">
+  <div class="d-flex justify-content-center">
+    <div class=" icon bg-blue p-4 rounded-circle"><i class="fa-solid fa-user text-white display-5"></i></div>
+  </div>
+        
+  <div class="d-flex justify-content-center my-4">
+    <div class=""><input type="file" class="form-control"></div>
+  </div>
+<div class="my-3">
+  <label for="fullName"> full name <span class="text-danger">*</span></label>   
+<input type="text" class="form-control"  id="fullName" value="" placeholder="enter full name" required> 
+</div>   
+<div class="my-3">
+  <label for="phoneNumber">phoneNumber <span class="text-danger">*</span></label>   
+<input type="text" class="form-control" id="phoneNumber" placeholder="e.g., 01114458313" requ ired> 
+</div>    
+<div class="my-3">
+  <label for="email">Email Adress</label>   
+<input type="email" class="form-control" id="email" placeholder="name@example.com"> 
+</div>    
+<div class="my-3">
+  <label for="adress"> Adress</label>   
+<input type="text" class="form-control" id="adress" placeholder="Enter Adress"> 
+</div>
+<div class="my-3">
+  <label for="group">group</label>
+<select id="group" class="contact_group form-control">
+    <option value="" selected disabled>Select a group</option>
+
+    <option value="family">Family</option>
+    <option value="friends">Friends</option>
+    <option value="work">Work</option>
+    <option value="school">School</option>
+    <option value="other">Other</option>
+    <option value="emergency">Emergency</option>
+</select></div>
+<div class="my-3">
+  <label for="notes"> notes</label>   
+<input type="text" class="form-control pb-4 pt-1" id="notes" placeholder="add notes about this contact"> 
+</div>
+
+<div class="my-3">
+<div class="d-flex flex-wrap justify-content-start">
+  <div class=""><input type="checkbox" name="state" id="favourite" class="radio-btn"><label for="favourite" ><div class="mx-1 d-inline-block icon">
+<i class="fa-solid fa-star text-warning"></i>favourite 
+  </div></label></div>
+  <div class=""><input type="checkbox" name="state" id="emergency"  class="radio-btn"><label for="emergency" ><div class="mx-1 d-inline-block icon">
+<i class="fa-solid fa-heart-pulse text-danger"></i>emergency 
+  </div></label></div>
+</div>
+</div>
+      </form>
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button id="addContact" type="button" class="btn btn-primary d-block" onclick="addInformation()" data-bs-dismiss="modal">save Contact</button>
+        <button id="updateContact" type="button" class="btn btn-primary d-none" onclick="changeItem()" data-bs-dismiss="modal">update Contact</button>
+      </div>
+    </div>
+  </div>
+</div>
+  </section>
+    <div class="container-fluid mt-5 bg-main py-5">
+        <div class="container">
+      <div class="w-100 row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
+              <div class="col">
+                <div class="inner bg-white p-3 rounded-4 border shadow-sm hover-shadow"><div class="d-flex flex-wrap">
+<div class="bg-blue icon p-1 px-4 rounded-3 me-4">
+<i class="fa-solid fa-people-group text-white"></i>
+</div>
+<div class="">
+    <small class=" fw-bold opacity-75"><p>Total</p></small>
+    <div class="h2" id="total"></div>
+</div></div>
+
+                </div>
+              </div>
+                 <div class="col">
+                <div class="inner bg-white p-3 rounded-4 border shadow-sm hover-shadow"><div class="d-flex flex-wrap">
+<div class="bg-blue icon p-1 px-4 rounded-3 bg-orange me-4">
+<i class="fa-solid fa-star text-white"></i>
+</div>
+<div class="">
+     <small class=" fw-bold opacity-75"><p>Favorites</p></small>
+    <div class="h2" id="favNumber"></div>
+</div></div>
+
+                </div>
+              </div>     <div class="col">
+                <div class="inner bg-white p-3 rounded-4 border shadow-sm hover-shadow"><div class="d-flex flex-wrap">
+<div class="bg-blue icon p-2 px-4 rounded-3 me-4 bg-red">
+<i class="fa-solid fa-heart-pulse text-white"></i>
+</div>
+<div class="">
+    <small class=" fw-bold opacity-75"><p>Emergency</p></small>
+    <div class="h2"  id="emerNumber"></div>
+</div></div>
+
+                </div>
+              </div>
+      </div>
+        </div>
+    </div>
+</section>
+<section>
+  <div class="container-fluid bg-main py-5">
+    <div class="container">
+<div class="row g-3">
+<div class="col-sm-12 col-md-12 col-xl-9">
+  <div class="inner">
+    <h2>All Contacts</h2>
+    <p class="opacity-75"> Manage and organize your 1 contacts</p>
+    <input type="search" oninput="search()" id="search" class="my-3 form-control" placeholder="search by name, phone or email">
+    <div class="row row-cols-1 row-cols-md-2 " id="cards">
+
+   
+    </div>
+  </div>
+</div>
+<div class="col-sm-12 col-md-12 col-xl-3">
+  <div class="card border shadow-sm rounded-4 mb-3">
+    <div class="card-body p-4" >
+      <div class="d-flex align-items-center mb-4">
+        <div class="bg-warning rounded-3 p-3 me-3 d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+          <i class="fa-solid fa-star text-white"></i>
+        </div>
+        <div>
+          <h5 class="mb-0 fw-bold">Favorites</h5>
+          <p class="mb-0 text-muted fs-small ">Quick access to starred contacts</p>
+        </div>
+      </div>
+
+<div class="" id="favouriteCard"></div>
+    </div>
+  </div>
+ <div class="card border shadow-sm rounded-4 mb-3">
+    <div class="card-body p-4">
+      <div class="d-flex align-items-center mb-4 bg-light-red" >
+        <div class="bg-danger rounded-3 p-3 me-3 d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+<i class="fa-solid fa-heart-pulse text-white"></i>
+        </div>
+        <div>
+          <h5 class="mb-0 fw-bold">Emergency</h5>
+          <p class="mb-0 text-muted fs-small ">Important contacts for urgent calls</p>
+        </div>
+      </div>
+<div class="" id="emergencyCard"></div>
+
+    </div>
+  </div>
+</div></div>
+    </div>
+  </div>
+
+</section>
+    <script src="./bootstrap.bundle.min.js"></script>
+    <script src="./main.js"></script>
+</body>
+</html>
